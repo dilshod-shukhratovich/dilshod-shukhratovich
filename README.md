@@ -1,9 +1,9 @@
 # Hi, I'm Dilshod 👋
 
 AI & ML student (final year, Acharya University) and freelance Python developer from Uzbekistan.
-I build Telegram bots and small automation tools, and I'm now learning **QA automation** with pytest and Playwright.
+I build Telegram bots and small automation tools, and I'm growing in **Python backend, QA automation** (pytest, Playwright) and **AI/ML**.
 
-🔍 **Open to:** QA / software testing internships · freelance Telegram bot projects
+🔍 **Open to:** internships in Python development, QA / software testing, or AI/ML · freelance Telegram bot projects
 
 ## 🛠 Skills
 - **Languages:** Python (main), Java (OOP basics), SQL
